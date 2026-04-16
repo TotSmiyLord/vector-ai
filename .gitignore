@@ -1,0 +1,9 @@
+.venv
+venv
+vector-ai
+__pycache__
+*.pyc
+.env
+ai.db
+*.wav
+*.mp3
